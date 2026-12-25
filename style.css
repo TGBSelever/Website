@@ -1,0 +1,12 @@
+p {
+    color: white;
+    font-size: 18px;
+    text-align: center; 
+    font-family: Arial, sans-serif;
+}
+code {
+    font-family: monospace;
+    color: lightgray;
+    background-color: #4f4f4f;
+    border-radius: 4px
+}
